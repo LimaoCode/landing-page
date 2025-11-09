@@ -1,0 +1,105 @@
+<!doctype html>
+<html lang="pt-BR">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width,initial-scale=1" />
+  <title>Landing Page — Início | Sobre mim | Contato</title>
+  <link rel="stylesheet" href="styles.css" />
+  <meta name="description" content="Landing page simples com três seções: início, sobre mim e contato." />
+</head>
+<body class="is-loading">
+  <header class="site-header">
+    <div class="container header-inner">
+      <a class="logo" href="#inicio">MinhaMarca</a>
+
+      <button id="nav-toggle" class="nav-toggle" aria-expanded="false" aria-controls="main-nav" aria-label="Abrir menu">
+        ☰
+      </button>
+
+      <nav id="main-nav" class="nav" aria-label="Menu principal">
+        <ul>
+          <li><a href="#inicio">Início</a></li>
+          <li><a href="#sobre">Sobre mim</a></li>
+          <li><a href="#contato">Contato</a></li>
+        </ul>
+      </nav>
+    </div>
+  </header>
+
+  <main>
+    <!-- Início / Hero -->
+    <section id="inicio" class="hero" aria-labelledby="hero-title">
+      <div class="container hero-inner">
+        <div class="hero-text">
+          <h1 id="hero-title" class="skeleton-text"><span class="skeleton-line" style="width:65%"></span></h1>
+          <p class="skeleton-text"><span class="skeleton-line" style="width:85%"></span></p>
+          <p class="cta-row">
+            <a class="btn primary btn-skeleton" href="#contato" style="pointer-events:none" aria-hidden="true"></a>
+            <a class="btn ghost btn-skeleton" href="#sobre" style="pointer-events:none" aria-hidden="true"></a>
+          </p>
+        </div>
+        <div class="hero-image">
+          <div class="skeleton skeleton-image" aria-hidden="true"></div>
+          <img src="https://via.placeholder.com/480x320.png?text=Imagem+de+apresenta%C3%A7%C3%A3o" alt="Imagem de apresentação" class="revealed" />
+        </div>
+      </div>
+    </section>
+
+    <!-- Sobre -->
+    <section id="sobre" class="about" aria-labelledby="sobre-title">
+      <div class="container about-inner">
+        <div class="about-image">
+          <img src="https://via.placeholder.com/300.png?text=Foto" alt="Foto pessoal" />
+        </div>
+        <div class="about-text">
+          <h2 id="sobre-title">Sobre mim</h2>
+          <p>Sou um(a) desenvolvedor(a) apaixonado(a) por criar aplicações limpas, acessíveis e responsivas. Tenho experiência com HTML, CSS, JavaScript e frameworks modernos.</p>
+          <ul class="skills">
+            <li>Front-end moderno (HTML, CSS, JS)</li>
+            <li>UI/UX e design responsivo</li>
+            <li>Desempenho e acessibilidade</li>
+          </ul>
+        </div>
+      </div>
+    </section>
+
+    <!-- Contato -->
+    <section id="contato" class="contact" aria-labelledby="contato-title">
+      <div class="container contact-inner">
+        <div class="contact-card card-skeleton">
+          <h2 id="contato-title" class="card-title">Contato</h2>
+          <p>Quer trabalhar comigo ou só dizer oi? Preencha o formulário abaixo ou envie um e‑mail diretamente.</p>
+
+          <form id="contact-form" novalidate>
+            <label for="name">Nome</label>
+            <input id="name" name="name" type="text" required placeholder="Seu nome" />
+
+            <label for="email">E-mail</label>
+            <input id="email" name="email" type="email" required placeholder="seu@exemplo.com" />
+
+            <label for="message">Mensagem</label>
+            <textarea id="message" name="message" rows="6" required placeholder="Escreva sua mensagem..."></textarea>
+
+            <div class="form-actions">
+              <button type="submit" class="btn primary">Enviar</button>
+              <button type="reset" class="btn ghost">Limpar</button>
+            </div>
+
+            <p id="form-status" class="form-status" role="status" aria-live="polite"></p>
+          </form>
+
+          <p class="alt-contact">Ou mande um e‑mail: <a href="mailto:seu.email@exemplo.com">seu.email@exemplo.com</a></p>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <div class="container">
+      <p>© <span id="year"></span> Seu Nome. Todos os direitos reservados.</p>
+    </div>
+  </footer>
+
+  <script src="script.js"></script>
+</body>
+</html>
